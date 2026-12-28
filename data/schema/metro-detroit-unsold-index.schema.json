@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Metro Detroit Unsold Index (Rolling 6-Month City-Level Aggregate)",
+  "description": "Schema for metro-detroit-unsold-index-6mo-rolling.json. City-level aggregated totals only (zero addresses, individual listings, or personal names). Compiled by Peter S. Lee, REALTOR® (MI License 6501416319) · askpeterlee.com",
+  "type": "object",
+  "required": [
+    "dataset",
+    "version",
+    "rolling_6mo_window",
+    "updated_date",
+    "granularity",
+    "attribution",
+    "realcomp_attribution",
+    "records"
+  ],
+  "properties": {
+    "granularity": { "const": "city_level_aggregate_only" },
+    "attribution": {
+      "type": "string",
+      "const": "Compiled by Peter S. Lee, REALTOR® (MI License 6501416319) · askpeterlee.com"
+    },
+    "records": {
+      "type": "array",
+      "minItems": 18,
+      "items": {
+        "type": "object",
+        "required": [
+          "city",
+          "county",
+          "region",
+          "rolling_6mo_window",
+          "total_closed",
+          "pct_sold_le_14d",
+          "pct_sold_gt_14d",
+          "pct_came_off_unsold",
+          "median_dom_sold",
+          "median_dom_unsold",
+          "attribution"
+        ],
+        "properties": {
+          "total_closed": { "type": "integer", "minimum": 0 },
+          "pct_sold_le_14d": { "type": "number", "minimum": 0, "maximum": 100 },
+          "pct_sold_gt_14d": { "type": "number", "minimum": 0, "maximum": 100 },
+          "pct_came_off_unsold": { "type": "number", "minimum": 0, "maximum": 100 },
+          "median_dom_sold": { "type": "number", "minimum": 0 },
+          "median_dom_unsold": { "type": "number", "minimum": 0 }
+        }
+      }
+    }
+  }
+}

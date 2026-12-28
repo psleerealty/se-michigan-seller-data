@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Southeast Michigan Municipal POS & Water Matrix",
+  "description": "Schema for municipal-pos-water-matrix.json. Compiled by Peter S. Lee, REALTOR® (MI License 6501416319) · askpeterlee.com",
+  "type": "object",
+  "required": ["dataset", "version", "verified_date", "attribution", "records"],
+  "properties": {
+    "dataset": { "type": "string" },
+    "version": { "type": "string" },
+    "verified_date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "attribution": {
+      "type": "string",
+      "const": "Compiled by Peter S. Lee, REALTOR® (MI License 6501416319) · askpeterlee.com"
+    },
+    "records": {
+      "type": "array",
+      "minItems": 18,
+      "items": {
+        "type": "object",
+        "required": [
+          "city_market",
+          "municipality",
+          "county",
+          "region",
+          "pos_required",
+          "pos_fee_usd",
+          "pos_lead_time",
+          "furnace_cert_required",
+          "buyer_escrow_affidavit_option",
+          "water_reading_notice",
+          "official_building_url",
+          "official_water_url",
+          "verified_date",
+          "attribution"
+        ],
+        "properties": {
+          "pos_required": { "type": "string", "enum": ["Y", "N"] },
+          "verified_date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "official_building_url": { "type": "string", "format": "uri" },
+          "official_water_url": { "type": "string", "format": "uri" }
+        }
+      }
+    }
+  }
+}
