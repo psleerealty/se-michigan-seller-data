@@ -1,0 +1,41 @@
+# Monthly Municipal Fee & PDF Drift Monitor (1st of every month, 13:00 UTC / 8am-9am ET)
+# Compiled by Peter S. Lee, REALTOR® (MI License 6501416319) · askpeterlee.com
+
+name: Monthly Municipal Fee Drift Monitor
+
+on:
+  schedule:
+    - cron: "0 13 1 * *"
+  workflow_dispatch:
+
+permissions:
+  issues: write
+  contents: read
+
+jobs:
+  check-fee-drift:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run municipal fee and PDF drift check
+        id: drift
+        continue-on-error: true
+        run: |
+          python3 scripts/check_fee_drift.py --report-md drift-report.md --fail-on-drift
+          echo "exit_code=$?" >> "$GITHUB_OUTPUT"
+      - name: Upload drift report artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: monthly-municipal-drift-report
+          path: drift-report.md
+      - name: Open GitHub Issue if fee or PDF drift detected
+        if: steps.drift.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create \
+            --title "Municipal Fee/PDF Drift Alert ($(date +%Y-%m-%d))" \
+            --body-file drift-report.md

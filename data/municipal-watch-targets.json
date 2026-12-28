@@ -1,0 +1,298 @@
+{
+  "monitor": "se-michigan-municipal-fee-drift-targets",
+  "version": "2026.12.1",
+  "updated_date": "2026-12-27",
+  "attribution": "Compiled by Peter S. Lee, REALTOR® (MI License 6501416319) · askpeterlee.com",
+  "priority_checks_first": [
+    "City of Southgate: check Home Sales webpage + linked Home Sales Application PDF for $60 vs $85 reinspection fee.",
+    "City of Woodhaven: check Downloadable Forms Document Center for latest Fee Schedule and Home Resale Inspection Form PDFs.",
+    "City of Westland: verify $250 Certificate of Approval and $80 Approval Letter to Close against Ch. 46 Master Fee Schedule."
+  ],
+  "targets": [
+    {
+      "municipality": "City of Southgate",
+      "city_market": "Southgate",
+      "priority": "priority_1",
+      "pos_required": "Y",
+      "baseline_pos_fee_usd": "200",
+      "baseline_reinspection_fee": "60 (webpage text eff. 2024-06-01; WATCH: verify Home Sales Application PDF for any $60 vs $85 discrepancy)",
+      "baseline_water_fee": "Not posted online (confirm when scheduling)",
+      "watch_urls": [
+        "https://www.southgatemi.gov/departments/home_sales.php",
+        "https://www.southgatemi.gov/departments/water/index.php"
+      ],
+      "watch_notes": "DRIFT WATCH #1: Official Home Sales webpage states $200 initial + $60 additional inspections (eff. June 1, 2024). Monthly monitor checks linked Home Sales Application PDF for any $60 vs $85 reinspection fee conflict."
+    },
+    {
+      "municipality": "City of Woodhaven",
+      "city_market": "Woodhaven",
+      "priority": "priority_2",
+      "pos_required": "Y",
+      "baseline_pos_fee_usd": "200",
+      "baseline_reinspection_fee": "Verify against latest Woodhaven Fee Schedule PDF",
+      "baseline_water_fee": "Not posted online (confirm when scheduling)",
+      "watch_urls": [
+        "https://www.woodhavenmi.org/departments/building_and_ordinance_enforcement/downloadable_forms.php",
+        "https://www.woodhavenmi.org/departments/water_and_sewer/water_department.php"
+      ],
+      "watch_notes": "DRIFT WATCH #2: Monthly monitor checks Woodhaven Downloadable Forms Document Center for updates to Fee Schedule, Home Resale Inspection Form, Buyer's Affidavit, and Resale Ordinance PDFs."
+    },
+    {
+      "municipality": "City of Westland",
+      "city_market": "Westland",
+      "priority": "priority_3",
+      "pos_required": "Y",
+      "baseline_pos_fee_usd": "250",
+      "baseline_reinspection_fee": "Verify per Chapter 46 Master Fee Schedule",
+      "baseline_water_fee": "Not posted online (confirm when scheduling)",
+      "watch_urls": [
+        "https://www.cityofwestland.com/550/Buying-or-Selling-a-Home",
+        "https://www.cityofwestland.com/346/Water-Billing",
+        "https://www.cityofwestland.com/698/City-of-Westland-Planning-Fee-Schedule"
+      ],
+      "watch_notes": "FEE DRIFT VERIFIED 2026-12-27: Official Westland webpage and Chapter 46 Master Fee Schedule (Supp. 66, June 18, 2026) list Temporary Certificate of Approval / Approval Letter to Close at $80.00 (up from $40.00)."
+    },
+    {
+      "municipality": "Charter Township of Brownstown",
+      "city_market": "Brownstown",
+      "priority": "standard",
+      "pos_required": "N",
+      "baseline_pos_fee_usd": "0",
+      "baseline_reinspection_fee": "N/A",
+      "baseline_water_fee": "20",
+      "watch_urls": [
+        "https://www.brownstown-mi.org/government/township_departments/community_services/forms___permits.php",
+        "https://www.brownstown-mi.org/government/township_departments/public_works/water_sewer_rates___fees.php"
+      ],
+      "watch_notes": "Many Brownstown parcels use Trenton, Flat Rock, or Rockwood mailing addresses; taxes, water, and permits run through Brownstown Township."
+    },
+    {
+      "municipality": "Charter Township of Canton",
+      "city_market": "Canton",
+      "priority": "standard",
+      "pos_required": "N",
+      "baseline_pos_fee_usd": "0",
+      "baseline_reinspection_fee": "N/A",
+      "baseline_water_fee": "20",
+      "watch_urls": [
+        "https://www.cantonmi.gov/298/Water-Sewer-Rates-Billing",
+        "https://www.cantonmi.gov/301/Meter-Readings"
+      ],
+      "watch_notes": "Rental properties separately require registration ($100) and biennial inspection ($200 + $40)."
+    },
+    {
+      "municipality": "City of Allen Park",
+      "city_market": "Allen Park",
+      "priority": "standard",
+      "pos_required": "Y",
+      "baseline_pos_fee_usd": "175",
+      "baseline_reinspection_fee": "0 (1 final re-inspection included)",
+      "baseline_water_fee": "20 (added to final bill)",
+      "watch_urls": [
+        "https://cityofallenpark.org/departments/building_and_engineering/residential_sales_inspection.php",
+        "https://cityofallenpark.org/departments/department_of_public_service/how_to_faqs.php"
+      ],
+      "watch_notes": "Ordinance 04-2019, Ch. 10, Art. 10, Sec. 10-404."
+    },
+    {
+      "municipality": "City of Dearborn",
+      "city_market": "Dearborn",
+      "priority": "standard",
+      "pos_required": "Y",
+      "baseline_pos_fee_usd": "225",
+      "baseline_reinspection_fee": "0 if work complete; 75 if unfinished",
+      "baseline_water_fee": "Not posted online (confirm when scheduling)",
+      "watch_urls": [
+        "https://dearborn.gov/residents/home-property/selling-or-buying-home/selling-home",
+        "https://dearborn.gov/residents/public-works-utilities/water"
+      ],
+      "watch_notes": "Certificate of Occupancy is issued in the buyer's name; email buyer name to DbnSales@dearborn.gov once under contract."
+    },
+    {
+      "municipality": "City of Farmington Hills",
+      "city_market": "Farmington Hills",
+      "priority": "standard",
+      "pos_required": "N",
+      "baseline_pos_fee_usd": "0",
+      "baseline_reinspection_fee": "N/A",
+      "baseline_water_fee": "0 (no final read)",
+      "watch_urls": [
+        "https://www.oaklandcountymi.gov/government/water-resources-commissioner/drinking-water/community-info/farmington-hills",
+        "https://www.oaklandcountymi.gov/government/water-resources-commissioner/services/billing-services/billing-faqs"
+      ],
+      "watch_notes": "Rental properties require separate rental registration and exterior Certificate of Compliance."
+    },
+    {
+      "municipality": "City of Livonia",
+      "city_market": "Livonia",
+      "priority": "standard",
+      "pos_required": "N",
+      "baseline_pos_fee_usd": "0",
+      "baseline_reinspection_fee": "N/A",
+      "baseline_water_fee": "0",
+      "watch_urls": [
+        "https://livonia.gov/1995/Check-Your-Pipes-Livonia",
+        "https://livonia.gov/1711/Water-Sewer-Billing"
+      ],
+      "watch_notes": "Longest water final-read lead time in dataset; schedule immediately upon accepted offer."
+    },
+    {
+      "municipality": "City of Northville",
+      "city_market": "Northville",
+      "priority": "standard",
+      "pos_required": "N",
+      "baseline_pos_fee_usd": "0",
+      "baseline_reinspection_fee": "N/A",
+      "baseline_water_fee": "0",
+      "watch_urls": [
+        "https://www.cityofnorthvillemi.gov/356/Fee-schedule",
+        "https://www.cityofnorthvillemi.gov/FormCenter/Finance-6/Utility-Account-Transfer-Form-47"
+      ],
+      "watch_notes": "Confirm City of Northville vs. Northville Township on tax bill; mailing address alone does not distinguish jurisdiction."
+    },
+    {
+      "municipality": "City of Novi",
+      "city_market": "Novi",
+      "priority": "standard",
+      "pos_required": "N",
+      "baseline_pos_fee_usd": "0",
+      "baseline_reinspection_fee": "N/A",
+      "baseline_water_fee": "Not posted online (confirm when scheduling)",
+      "watch_urls": [
+        "https://cityofnovi.org/water/faqs/",
+        "https://cityofnovi.org/water/final-water-bill-request-form/"
+      ],
+      "watch_notes": "No phone meter reads accepted; seller, agent, or title company requests official read."
+    },
+    {
+      "municipality": "City of Plymouth",
+      "city_market": "Plymouth",
+      "priority": "standard",
+      "pos_required": "N",
+      "baseline_pos_fee_usd": "0",
+      "baseline_reinspection_fee": "N/A",
+      "baseline_water_fee": "0",
+      "watch_urls": [
+        "https://www.plymouthmi.gov/government/departments/municipal_services",
+        "https://www.plymouthmi.gov/how_do_i/request/final_water_read"
+      ],
+      "watch_notes": "City of Plymouth parcel IDs start with 49; distinct from Plymouth Charter Township."
+    },
+    {
+      "municipality": "City of Riverview",
+      "city_market": "Riverview",
+      "priority": "standard",
+      "pos_required": "Y",
+      "baseline_pos_fee_usd": "200",
+      "baseline_reinspection_fee": "75 (residential sale; note rental re-inspection is $85)",
+      "baseline_water_fee": "0",
+      "watch_urls": [
+        "https://www.cityofriverview.com/departments/building_and_engineering/index.php",
+        "https://www.cityofriverview.com/departments/public_works/water_maintenance.php",
+        "https://cityofriverview.com/Home%20Sale%20Checklist.pdf"
+      ],
+      "watch_notes": "Home Sale Checklist PDF at https://cityofriverview.com/Home%20Sale%20Checklist.pdf. Do not confuse residential sale ($75 re-inspection) with rental program ($85 re-inspection)."
+    },
+    {
+      "municipality": "City of Taylor",
+      "city_market": "Taylor",
+      "priority": "standard",
+      "pos_required": "Y",
+      "baseline_pos_fee_usd": "200",
+      "baseline_reinspection_fee": "0 for 1st re-inspection (2025-2026 fee schedule includes 1st & 2nd inspections)",
+      "baseline_water_fee": "20 (added to final bill)",
+      "watch_urls": [
+        "https://www.cityoftaylor.com/FormCenter/Building-Department-Forms-11/Building-Department-ReOccupancy-Inspecti-64",
+        "https://www.cityoftaylor.com/faq.aspx?TID=21",
+        "https://www.cityoftaylor.com/DocumentCenter/View/22123/20252026-Building-Fee-ADAC"
+      ],
+      "watch_notes": "2025-2026 Building Fee PDF: https://www.cityoftaylor.com/DocumentCenter/View/22123/20252026-Building-Fee-ADAC."
+    },
+    {
+      "municipality": "City of Trenton",
+      "city_market": "Trenton",
+      "priority": "standard",
+      "pos_required": "Y",
+      "baseline_pos_fee_usd": "210",
+      "baseline_reinspection_fee": "0 for 1st re-inspection (included in $210 fee)",
+      "baseline_water_fee": "Not posted online (confirm with Treasurer)",
+      "watch_urls": [
+        "https://www.trentonmi.org/1045/Sale-of-Home---Inspection-Upon-Transfer-",
+        "https://www.trentonmi.org/DocumentCenter/View/4573/Closing-Instructions-for-Final-Utility-Billl-040825",
+        "https://www.trentonmi.org/DocumentCenter/View/1401/Sale-of-Home-Application"
+      ],
+      "watch_notes": "Application PDF: https://www.trentonmi.org/DocumentCenter/View/1401/Sale-of-Home-Application."
+    },
+    {
+      "municipality": "City of Troy",
+      "city_market": "Troy",
+      "priority": "standard",
+      "pos_required": "N",
+      "baseline_pos_fee_usd": "0",
+      "baseline_reinspection_fee": "N/A",
+      "baseline_water_fee": "Not posted online (confirm with Treasurer 248-524-3333)",
+      "watch_urls": [
+        "https://troymi.gov/departments/building_inspections/index.php",
+        "https://cms6.revize.com/revize/citytroymi/Departments/City%20Treasurer/AutomaticWaterBillPaymentFAQs.pdf"
+      ],
+      "watch_notes": "Water & Sewer Division: 248-524-3370."
+    },
+    {
+      "municipality": "City of Wyandotte",
+      "city_market": "Wyandotte",
+      "priority": "standard",
+      "pos_required": "Y",
+      "baseline_pos_fee_usd": "200",
+      "baseline_reinspection_fee": "Verify on Upon-Sale Application PDF",
+      "baseline_water_fee": "Not posted online (confirm with WMS)",
+      "watch_urls": [
+        "https://www.wyandottemi.gov/747/Upon-Sale-Inspections",
+        "https://www.wyandottemi.gov/FormCenter/Encrypted-Forms-10/StopDisconnect-Service-57",
+        "https://www.wyandottemi.gov/295/Forms"
+      ],
+      "watch_notes": "DETAIL DRIFT VERIFIED 2026-12-27: Official Wyandotte page specifies Mon-Thu 9am-2pm inspection hours and 5-year transferable residential Certificate of Approval (1 year for rentals); Code Sec. 171.004."
+    },
+    {
+      "municipality": "Grosse Ile Township",
+      "city_market": "Grosse Ile",
+      "priority": "standard",
+      "pos_required": "N",
+      "baseline_pos_fee_usd": "0",
+      "baseline_reinspection_fee": "N/A",
+      "baseline_water_fee": "0",
+      "watch_urls": [
+        "https://www.grosseile.com/",
+        "https://cms4files1.revize.com/grosseilemi/How%20To%20Read%20Your%20Meter.pdf"
+      ],
+      "watch_notes": "Final water read steps are not published online; verified directly with Grosse Ile Township Utility Billing."
+    },
+    {
+      "municipality": "Northville Charter Township",
+      "city_market": "Northville",
+      "priority": "standard",
+      "pos_required": "N",
+      "baseline_pos_fee_usd": "0",
+      "baseline_reinspection_fee": "N/A",
+      "baseline_water_fee": "25",
+      "watch_urls": [
+        "https://www.twp.northville.mi.us/services/financial-services/water-and-sewer-financial-services/fees",
+        "https://www.twp.northville.mi.us/services/financial-services/water-and-sewer-financial-services/moving-request-a-final"
+      ],
+      "watch_notes": "Distinct from City of Northville; carries $25 final meter reading fee."
+    },
+    {
+      "municipality": "Plymouth Charter Township",
+      "city_market": "Plymouth",
+      "priority": "standard",
+      "pos_required": "N",
+      "baseline_pos_fee_usd": "0",
+      "baseline_reinspection_fee": "N/A",
+      "baseline_water_fee": "See Township DPW Schedule of Fees",
+      "watch_urls": [
+        "https://www.plymouthtwp.org/government/departments/public_works/schedule_of_fees.php",
+        "https://www.plymouthtwp.org/government/departments/public_works/water_billing.php"
+      ],
+      "watch_notes": "Distinct from City of Plymouth; without a final bill at closing, unpaid balances stay with the property."
+    }
+  ]
+}
