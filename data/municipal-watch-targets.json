@@ -15,13 +15,13 @@
       "priority": "priority_1",
       "pos_required": "Y",
       "baseline_pos_fee_usd": "200",
-      "baseline_reinspection_fee": "60 (webpage text eff. 2024-06-01; WATCH: verify Home Sales Application PDF for any $60 vs $85 discrepancy)",
+      "baseline_reinspection_fee": "60 on Home Sales webpage (eff. 2024-06-01) vs 85 on 2024-25 city fee schedule — confirm with Home Sales office (734-258-7783)",
       "baseline_water_fee": "Not posted online (confirm when scheduling)",
       "watch_urls": [
         "https://www.southgatemi.gov/departments/home_sales.php",
         "https://www.southgatemi.gov/departments/water/index.php"
       ],
-      "watch_notes": "DRIFT WATCH #1: Official Home Sales webpage states $200 initial + $60 additional inspections (eff. June 1, 2024). Monthly monitor checks linked Home Sales Application PDF for any $60 vs $85 reinspection fee conflict."
+      "watch_notes": "DRIFT WATCH #1: Official Home Sales webpage lists $200 initial + $60 additional inspections (eff. June 1, 2024), whereas Southgate's 2024-25 fee schedule lists $85 reinspections; confirm current charge directly with Home Sales (734-258-7783)."
     },
     {
       "municipality": "City of Woodhaven",

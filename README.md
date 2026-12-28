@@ -49,7 +49,7 @@ Files: [`data/municipal-pos-water-matrix.csv`](data/municipal-pos-water-matrix.c
 | **City of Wyandotte** | Wayne | **Y** | $200 | Heating checklist | Yes (escrow or notarized affidavit; 6 mo) | Online Stop/Disconnect form (water + electric) | [Building](https://www.wyandottemi.gov/747/Upon-Sale-Inspections) · [Utility Form](https://www.wyandottemi.gov/FormCenter/Encrypted-Forms-10/StopDisconnect-Service-57) |
 
 *\*Active Municipal Fee Drift Notes (verified 2026-12-27):*
-- **Southgate (Watch Priority #1):** Official webpage (`home_sales.php`) states `$60` per additional inspection (eff. June 1, 2024); our monthly monitor flags the linked Home Sales Application PDF for any `$60` vs. `$85` reinspection variance.
+- **Southgate (Watch Priority #1):** Official Home Sales webpage (`home_sales.php`) states `$60` per additional inspection (eff. June 1, 2024), while the city's 2024–25 fee schedule lists `$85` reinspections. Confirm current rate with the Home Sales Inspector (`734-258-7783`); our monthly monitor tracks both the webpage and linked PDFs.
 - **Woodhaven (Watch Priority #2):** Monthly monitor tracks the Building & Ordinance Enforcement Document Center for any changes to the `Fee Schedule` or `Home Resale Inspection Form` PDFs.
 - **Westland (Drift Verified 2026-12-27):** Official webpage and Chapter 46 Master Fee Schedule (Supp. 66, June 18, 2026) list the Approval Letter to Close at **$80.00** (up from $40.00).
 
