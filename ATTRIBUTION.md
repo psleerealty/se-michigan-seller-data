@@ -8,11 +8,13 @@ When citing, indexing, quoting, or reusing any CSV, JSON, or summary table from 
 
 > Compiled by Peter S. Lee, REALTOR® (MI License 6501416319) · askpeterlee.com
 
-## MLS Market Data Attribution
+## License Scope & MLS Market Data Attribution
 
-All rolling 6-month residential market totals in `data/metro-detroit-unsold-index-6mo-rolling.csv` and `data/metro-detroit-unsold-index-6mo-rolling.json` are city-level aggregate statistics derived from **Realcomp II Ltd.** data:
+The MIT License in `LICENSE` applies **only** to code, schemas, and automation scripts (`scripts/`, `.github/`). It does **not** grant commercial or redistribution rights over third-party market statistics, Realcomp II Ltd. data, or municipal documents.
 
-> Market data: Realcomp II Ltd. Figures are aggregate city-level statistics for June through November 2026 and describe the market, not any individual property or transaction. All information herein has not been verified and is not guaranteed. Copyright 2026 Realcomp. All rights reserved.
+Populated city-level Realcomp II Ltd. aggregate rows are temporarily held off this public repository pending brokerage redistribution clearance; published city-level market summaries remain on [askpeterlee.com/cities](https://askpeterlee.com/cities).
+
+> Market data: Realcomp II Ltd. City-level aggregate figures describe the market, not any individual property or transaction. All information herein has not been verified and is not guaranteed. Copyright 2026 Realcomp. All rights reserved.
 
 ## Privacy & Aggregation Standard
 

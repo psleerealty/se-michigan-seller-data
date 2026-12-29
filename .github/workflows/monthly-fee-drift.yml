@@ -7,6 +7,15 @@ on:
   schedule:
     - cron: "0 13 1 * *"
   workflow_dispatch:
+    inputs:
+      capture_baseline:
+        description: "Capture fresh municipal-snapshots.json artifact for baseline commit"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
 
 permissions:
   issues: write
@@ -24,13 +33,20 @@ jobs:
         id: drift
         continue-on-error: true
         run: |
-          python3 scripts/check_fee_drift.py --report-md drift-report.md --fail-on-drift
+          if [ "${{ inputs.capture_baseline }}" = "true" ]; then
+            python3 scripts/check_fee_drift.py --update-snapshots --report-md drift-report.md
+          else
+            python3 scripts/check_fee_drift.py --report-md drift-report.md --fail-on-drift
+          fi
           echo "exit_code=$?" >> "$GITHUB_OUTPUT"
       - name: Upload drift report artifact
         uses: actions/upload-artifact@v4
         with:
           name: monthly-municipal-drift-report
-          path: drift-report.md
+          path: |
+            drift-report.md
+            data/municipal-snapshots.json
+          if-no-files-found: ignore
       - name: Open GitHub Issue if fee or PDF drift detected
         if: steps.drift.outcome == 'failure'
         env:

@@ -1,6 +1,14 @@
-MIT License
+MIT License (Code and Automation Scripts Only)
 
-Copyright (c) 2026 psleerealty
+Copyright (c) 2026 Peter S. Lee (psleerealty)
+
+SCOPE NOTICE:
+This MIT License applies SOLELY to the software, validation scripts, schemas,
+and workflow automation files in this repository (e.g., `scripts/` and `.github/`).
+It does NOT grant any commercial or redistribution license over third-party
+market statistics, Realcomp II Ltd. data, or municipal government documents
+referenced in this repository. All third-party data and trademarks remain
+subject to their respective rights holders; see `ATTRIBUTION.md`.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

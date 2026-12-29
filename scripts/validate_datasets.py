@@ -66,6 +66,10 @@ def validate_unsold_index() -> None:
         fail("metro-detroit-unsold-index-6mo-rolling.json missing Realcomp II Ltd. attribution")
     if len(csv_rows) != len(json_obj["records"]):
         fail("Unsold index CSV and JSON row counts differ")
+    if json_obj.get("status") == "pending_broker_clearance":
+        if len(csv_rows) != 0:
+            fail("Unsold index marked pending_broker_clearance must not contain public rows")
+        return
     if len(csv_rows) < 18:
         fail(f"Expected >= 18 city rows, found {len(csv_rows)}")
 
@@ -97,7 +101,9 @@ def main() -> None:
     validate_pos_matrix()
     validate_unsold_index()
     validate_docs()
-    print("ALL VALIDATIONS PASSED (POS matrix: 20 jurisdictions, Unsold index: 18 cities, zero PII, attribution verified).")
+    unsold = json.loads((DATA_DIR / "metro-detroit-unsold-index-6mo-rolling.json").read_text(encoding="utf-8"))
+    unsold_status = f"pending_broker_clearance (0 public rows)" if unsold.get("status") == "pending_broker_clearance" else f"{len(unsold['records'])} cities"
+    print(f"ALL VALIDATIONS PASSED (POS matrix: 20 jurisdictions, Unsold index: {unsold_status}, zero PII, attribution verified).")
 
 
 if __name__ == "__main__":

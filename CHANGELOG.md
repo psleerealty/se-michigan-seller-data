@@ -2,6 +2,14 @@
 
 Compiled by Peter S. Lee, REALTOR® (MI License 6501416319) · askpeterlee.com
 
+## [2026.12.2] - 2026-12-28
+
+### Compliance & Data Accuracy Fixes
+- **Broker Clearance Hold:** Temporarily removed populated Realcomp II Ltd. market rows from `data/metro-detroit-unsold-index-6mo-rolling.{csv,json}` and `README.md` (keeping schema and monthly import template intact) pending brokerage redistribution review; published city-level summaries remain on `askpeterlee.com/cities`.
+- **License Scope:** Narrowed `LICENSE` (MIT) strictly to code, schemas, and automation scripts (`scripts/`, `.github/`), explicitly excluding third-party market statistics and municipal documents.
+- **City of Riverview:** Corrected `furnace_cert_required` to `Y` per the City of Riverview Home Sale Checklist and removed inaccurate single-family rental reinspection comparison.
+- **Fee Drift Workflow:** Added `capture_baseline` option to `.github/workflows/monthly-fee-drift.yml` to generate `data/municipal-snapshots.json` for month-over-month SHA-256 diffing.
+
 ## [2026.12.1] - 2026-12-27
 
 ### Added

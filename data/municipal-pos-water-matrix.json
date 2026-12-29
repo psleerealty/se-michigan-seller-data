@@ -298,9 +298,9 @@
       "pos_document_name": "Home Sale Inspection",
       "pos_scope": "Interior and exterior (utilities must be on; +$50 if utilities off)",
       "pos_fee_usd": "200",
-      "pos_reinspection_fee_usd": "75 (residential sale; note rental re-inspection is $85)",
+      "pos_reinspection_fee_usd": "75 per additional inspection",
       "pos_lead_time": "Inspections Mon/Wed/Fri PM and Tue/Thu AM; $50 cancellation fee; Building Dept 734-281-4242",
-      "furnace_cert_required": "N - Not listed as a separate third-party requirement on standard checklist (confirm if HVAC violations cited)",
+      "furnace_cert_required": "Y - Furnace/heating certification required per City of Riverview Home Sale Checklist (confirm current form with Building Dept 734-281-4242)",
       "buyer_escrow_affidavit_option": "Y - Buyer signs affidavit taking on repairs + escrow deposit set by city; 6 months to finish repairs",
       "water_reading_notice": "1 day notice before closing via DPW (734-281-4270)",
       "water_reading_fee_usd": "0",
@@ -308,8 +308,8 @@
       "official_water_url": "https://www.cityofriverview.com/departments/public_works/water_maintenance.php",
       "askpeterlee_guide_url": "https://askpeterlee.com/cities/riverview",
       "drift_watch_priority": "standard",
-      "notes": "Home Sale Checklist PDF at https://cityofriverview.com/Home%20Sale%20Checklist.pdf. Do not confuse residential sale ($75 re-inspection) with rental program ($85 re-inspection).",
-      "verified_date": "2026-12-27",
+      "notes": "Home Sale Checklist PDF at https://cityofriverview.com/Home%20Sale%20Checklist.pdf.",
+      "verified_date": "2026-12-28",
       "attribution": "Compiled by Peter S. Lee, REALTOR® (MI License 6501416319) · askpeterlee.com"
     },
     {
