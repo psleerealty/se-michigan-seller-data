@@ -7,7 +7,7 @@ A public, versioned, machine-readable dataset for Southeast Michigan residential
 1. **Municipal Point-of-Sale (POS) Inspection & Final Water Reading Matrix** (`data/municipal-pos-water-matrix.csv` & `.json`) — 18 Southeast Michigan markets across **20 municipal jurisdictions** (City and Township split for Northville and Plymouth).
 2. **Metro Detroit Unsold Index — Rolling 6-Month City-Level Aggregate** (`data/metro-detroit-unsold-index-6mo-rolling.csv` & `.json`) — city-level residential outcome totals derived from **Realcomp II Ltd.** data (zero addresses, individual listings, or personal names).
 
-> **Current Dataset Version:** `2026.12.2` · **Last Municipal Verification:** `2026-12-28` · **Realcomp Dataset Status:** Schema & import pipeline ready (populated rows held pending brokerage redistribution clearance)
+> **Current Dataset Version:** `2026.12.3` · **Last Municipal Verification:** `2026-12-28` · **Realcomp Dataset Status:** Schema & import pipeline ready (populated rows held pending brokerage redistribution clearance)
 
 ---
 
@@ -39,19 +39,19 @@ Files: [`data/municipal-pos-water-matrix.csv`](data/municipal-pos-water-matrix.c
 | **City of Novi** | Oakland | N | $0 | No | N/A | >=1 week, 248-347-0440 or online form | [Water Form](https://cityofnovi.org/water/final-water-bill-request-form/) |
 | **City of Plymouth** | Wayne | N | $0 | No | N/A | 1–2 days, 734-453-7737 ext. 0 ($0) | [Water](https://www.plymouthmi.gov/how_do_i/request/final_water_read) |
 | **Plymouth Charter Twp.** | Wayne | N | $0 | No | N/A | >=48 hrs; self-read meter + cart photo form | [Water](https://www.plymouthtwp.org/government/departments/public_works/water_billing.php) |
-| **City of Riverview** | Wayne | **Y** | $200 (+$75 reinspect) | Yes (per city checklist) | Yes (affidavit + city-set escrow; 6 mo) | 1 day ahead, DPW 734-281-4270 ($0) | [Building](https://www.cityofriverview.com/departments/building_and_engineering/index.php) · [Water](https://www.cityofriverview.com/departments/public_works/water_maintenance.php) |
-| **City of Southgate** | Wayne | **Y** | $200 exterior (+$60 webpage*) | No (exterior only) | Yes ($1,000 escrow + affidavit before closing) | Call 734-258-3074 | [Home Sales](https://www.southgatemi.gov/departments/home_sales.php) · [Water](https://www.southgatemi.gov/departments/water/index.php) |
+| **City of Riverview** | Wayne | **Y** | $200 (+$75 reinspect) | Yes (licensed HVAC cert to city) | Yes (affidavit + city-set escrow; 6 mo) | 1 day ahead, DPW 734-281-4270 ($0) | [Building](https://www.cityofriverview.com/departments/building_and_engineering/index.php) · [Water](https://www.cityofriverview.com/departments/public_works/water_maintenance.php) |
+| **City of Southgate** | Wayne | **Y** | $200 exterior (+$60 reinspect) | No (exterior only) | Yes ($1,000 escrow + signed affidavit before closing) | Call 734-258-3074 | [Home Sales](https://www.southgatemi.gov/departments/home_sales.php) · [Water](https://www.southgatemi.gov/departments/water/index.php) |
 | **City of Taylor** | Wayne | **Y** | $200 (incl. 1st & 2nd) | No (city inspects) | Partial ($75 Closing Cert; no escrow; no move-in until C/O) | Few days ahead, 734-287-6550 ($20) | [Building](https://www.cityoftaylor.com/FormCenter/Building-Department-Forms-11/Building-Department-ReOccupancy-Inspecti-64) · [Water](https://www.cityoftaylor.com/faq.aspx?TID=21) |
 | **City of Trenton** | Wayne | **Y** | $210 (incl. 1 reinspect) | Yes (heat-exchanger test) | Yes (notarized buyer affidavit) | Before move-in, Treasurer 734-675-6510 | [Building](https://www.trentonmi.org/1045/Sale-of-Home---Inspection-Upon-Transfer-) · [Water PDF](https://www.trentonmi.org/DocumentCenter/View/4573/Closing-Instructions-for-Final-Utility-Billl-040825) |
 | **City of Troy** | Oakland | N* | $0 (open violation blocks sale) | No | Conditional (notarized buyer statement if open violation) | >=1 business day online self-read form (cash/check) | [Building](https://troymi.gov/departments/building_inspections/index.php) |
 | **City of Westland** | Wayne | **Y** | $250 | Yes (Westland-reg. HVAC + chimney if fireplace) | Yes ($80 Approval Letter to Close*; 90 days) | Call 734-467-3175 | [Building](https://www.cityofwestland.com/550/Buying-or-Selling-a-Home) · [Water](https://www.cityofwestland.com/346/Water-Billing) |
-| **City of Woodhaven** | Wayne | **Y** | $200* | Verify latest PDF | Yes (notarized Buyer's Affidavit; no move-in until pass) | Call 734-675-4908 | [Forms](https://www.woodhavenmi.org/departments/building_and_ordinance_enforcement/downloadable_forms.php) · [Water](https://www.woodhavenmi.org/departments/water_and_sewer/water_department.php) |
+| **City of Woodhaven** | Wayne | **Y** | $200 (+$40/inspector reinspect) | Yes (if >2 yrs old, heat-exchanger test/cert) | Yes (affidavit notarized or witnessed by Building Dept; no move-in until pass; 60 days from closing) | Call 734-675-4908 | [Forms](https://www.woodhavenmi.org/departments/building_and_ordinance_enforcement/downloadable_forms.php) · [Water](https://www.woodhavenmi.org/departments/water_and_sewer/water_department.php) |
 | **City of Wyandotte** | Wayne | **Y** | $200 | Heating checklist | Yes (escrow or notarized affidavit; 6 mo) | Online Stop/Disconnect form (water + electric) | [Building](https://www.wyandottemi.gov/747/Upon-Sale-Inspections) · [Utility Form](https://www.wyandottemi.gov/FormCenter/Encrypted-Forms-10/StopDisconnect-Service-57) |
 
-*\*Active Municipal Fee Drift Notes (verified 2026-12-28):*
-- **Southgate (Watch Priority #1):** Official Home Sales webpage (`home_sales.php`) states `$60` per additional inspection (eff. June 1, 2024), while the city's 2024–25 fee schedule lists `$85` reinspections. Confirm current rate with the Home Sales Inspector (`734-258-7783`); our monthly monitor tracks both the webpage and linked PDFs.
-- **Woodhaven (Watch Priority #2):** Monthly monitor tracks the Building & Ordinance Enforcement Document Center for any changes to the `Fee Schedule` or `Home Resale Inspection Form` PDFs.
-- **Westland (Drift Verified 2026-12-27):** Official webpage and Chapter 46 Master Fee Schedule (Supp. 66, June 18, 2026) list the Approval Letter to Close at **$80.00** (up from $40.00).
+*\*Municipal Verification Notes (verified 2026-12-28):*
+- **Southgate:** Exterior-only inspection is `$200`, with `$60` per re-inspection; allow 2 weeks to schedule and 5 business days for the report (`734-258-7783`). Monthly monitor watches `home_sales.php` and linked PDFs for any changes.
+- **Woodhaven:** `$200` initial inspection plus `$40` per inspector for re-inspection; furnace heat-exchanger test/certification required if >2 years old; buyer affidavit may be notarized or witnessed by the Building Department (no move-in until repairs pass; 60 days from closing per city form).
+- **Westland:** Official webpage and Chapter 46 Master Fee Schedule (Supp. 66, June 18, 2026) list the Approval Letter to Close at **$80.00** (up from $40.00).
 
 ---
 

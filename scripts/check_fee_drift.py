@@ -194,9 +194,9 @@ def main() -> None:
         f"- **Drift alerts detected:** {len(drift_items)}",
         f"- **Fetch errors:** {len(errors)}",
         "",
-        "## Priority Checks (Southgate & Woodhaven First)",
-        "- **Southgate:** Check `home_sales.php` and linked Home Sales Application PDF for `$60` vs. `$85` reinspection fee.",
-        "- **Woodhaven:** Check `downloadable_forms.php` for updated `Fee Schedule` and `Home Resale Inspection Form` PDFs.",
+        "## Priority Checks (Southgate, Woodhaven & Westland First)",
+        "- **Southgate:** Verify `$200` exterior inspection and `$60` re-inspection fee on `home_sales.php` and linked PDFs.",
+        "- **Woodhaven:** Verify `$200` initial, `$40`/inspector re-inspection, furnace (>2 yrs) cert, and 60-day Buyer's Affidavit PDFs.",
         "- **Westland:** Verify `$250` Certificate of Approval and `$80` Approval Letter to Close (Ch. 46 Master Fee Schedule).",
         "",
     ]

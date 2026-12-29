@@ -1,11 +1,11 @@
 {
   "monitor": "se-michigan-municipal-fee-drift-targets",
-  "version": "2026.12.1",
-  "updated_date": "2026-12-27",
+  "version": "2026.12.3",
+  "updated_date": "2026-12-28",
   "attribution": "Compiled by Peter S. Lee, REALTOR® (MI License 6501416319) · askpeterlee.com",
   "priority_checks_first": [
-    "City of Southgate: check Home Sales webpage + linked Home Sales Application PDF for $60 vs $85 reinspection fee.",
-    "City of Woodhaven: check Downloadable Forms Document Center for latest Fee Schedule and Home Resale Inspection Form PDFs.",
+    "City of Southgate: verify $200 exterior inspection and $60 re-inspection fee on home_sales.php and linked PDFs.",
+    "City of Woodhaven: verify $200 initial, $40/inspector re-inspection, furnace (>2 yrs) cert, and 60-day Buyer's Affidavit PDFs.",
     "City of Westland: verify $250 Certificate of Approval and $80 Approval Letter to Close against Ch. 46 Master Fee Schedule."
   ],
   "targets": [
@@ -15,13 +15,13 @@
       "priority": "priority_1",
       "pos_required": "Y",
       "baseline_pos_fee_usd": "200",
-      "baseline_reinspection_fee": "60 on Home Sales webpage (eff. 2024-06-01) vs 85 on 2024-25 city fee schedule — confirm with Home Sales office (734-258-7783)",
+      "baseline_reinspection_fee": "60 per re-inspection",
       "baseline_water_fee": "Not posted online (confirm when scheduling)",
       "watch_urls": [
         "https://www.southgatemi.gov/departments/home_sales.php",
         "https://www.southgatemi.gov/departments/water/index.php"
       ],
-      "watch_notes": "DRIFT WATCH #1: Official Home Sales webpage lists $200 initial + $60 additional inspections (eff. June 1, 2024), whereas Southgate's 2024-25 fee schedule lists $85 reinspections; confirm current charge directly with Home Sales (734-258-7783)."
+      "watch_notes": "Verified 2026-12-28: Exterior-only inspection is $200 with $60 per re-inspection (Home Sales Inspector 734-258-7783). Monthly monitor watches home_sales.php and linked PDFs for any fee schedule updates."
     },
     {
       "municipality": "City of Woodhaven",
@@ -29,13 +29,13 @@
       "priority": "priority_2",
       "pos_required": "Y",
       "baseline_pos_fee_usd": "200",
-      "baseline_reinspection_fee": "Verify against latest Woodhaven Fee Schedule PDF",
+      "baseline_reinspection_fee": "40 per inspector",
       "baseline_water_fee": "Not posted online (confirm when scheduling)",
       "watch_urls": [
         "https://www.woodhavenmi.org/departments/building_and_ordinance_enforcement/downloadable_forms.php",
         "https://www.woodhavenmi.org/departments/water_and_sewer/water_department.php"
       ],
-      "watch_notes": "DRIFT WATCH #2: Monthly monitor checks Woodhaven Downloadable Forms Document Center for updates to Fee Schedule, Home Resale Inspection Form, Buyer's Affidavit, and Resale Ordinance PDFs."
+      "watch_notes": "Verified 2026-12-28: $200 initial + $40 per inspector for re-inspection; furnace heat-exchanger test/cert if >2 years old; buyer affidavit notarized or witnessed by Building Dept (60 days from closing, no move-in until pass)."
     },
     {
       "municipality": "City of Westland",
@@ -184,14 +184,14 @@
       "priority": "standard",
       "pos_required": "Y",
       "baseline_pos_fee_usd": "200",
-      "baseline_reinspection_fee": "75 (residential sale; note rental re-inspection is $85)",
+      "baseline_reinspection_fee": "75 per re-inspection",
       "baseline_water_fee": "0",
       "watch_urls": [
         "https://www.cityofriverview.com/departments/building_and_engineering/index.php",
         "https://www.cityofriverview.com/departments/public_works/water_maintenance.php",
         "https://cityofriverview.com/Home%20Sale%20Checklist.pdf"
       ],
-      "watch_notes": "Home Sale Checklist PDF at https://cityofriverview.com/Home%20Sale%20Checklist.pdf. Do not confuse residential sale ($75 re-inspection) with rental program ($85 re-inspection)."
+      "watch_notes": "Verified 2026-12-28: $200 initial + $75 per re-inspection (+$50 utilities off, $50 cancel); licensed heating contractor furnace cert submitted to city; 6-month buyer affidavit + city-set escrow."
     },
     {
       "municipality": "City of Taylor",

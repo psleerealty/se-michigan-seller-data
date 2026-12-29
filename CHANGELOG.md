@@ -2,6 +2,13 @@
 
 Compiled by Peter S. Lee, REALTOR® (MI License 6501416319) · askpeterlee.com
 
+## [2026.12.3] - 2026-12-28
+
+### Verified Municipal Sync (`askpeterlee.com` Parity)
+- **City of Riverview:** Synced furnace certification rule (`licensed heating contractor must inspect the furnace and submit the certificate to the city`), `$200` initial / `$75` re-inspection (`+$50` utilities off, `$50` cancel), and 6-month buyer affidavit + city-set escrow wording.
+- **City of Southgate:** Synced verified exterior-only `$200` inspection + `$60` re-inspection fee, 2-week scheduling / 5-business-day report timing, `$1,000` escrow + signed affidavit before closing, and Home Sales Inspector `734-258-7783` (removed stale `$60 vs $85` conflict wording).
+- **City of Woodhaven:** Synced `$200` initial + `$40` per inspector re-inspection, furnace heat-exchanger test/certification if >2 years old, and buyer affidavit (notarized or witnessed by Building Department; no move-in until pass; 60 days from closing).
+
 ## [2026.12.2] - 2026-12-28
 
 ### Compliance & Data Accuracy Fixes

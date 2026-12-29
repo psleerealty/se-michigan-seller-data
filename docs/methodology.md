@@ -18,7 +18,7 @@ Northville and Plymouth are represented as two municipal rows each because the C
 - Every record is verified directly against official municipal websites (`.gov`, `.org`, `.us`, or official city domains) and published fee schedules or ordinances.
 - Where a municipality does not publish a fee or step online (for example, Grosse Ile Township final water reading procedures), the dataset explicitly states that the value is not posted online or was verified directly with the municipal office. **No fee or requirement is ever estimated or fabricated.**
 - Each row records `verified_date` in ISO `YYYY-MM-DD` format.
-- Monthly drift monitoring (`scripts/check_fee_drift.py` and `.github/workflows/monthly-fee-drift.yml`) tracks official URLs and fee PDFs, prioritizing Southgate (`$60` webpage vs. `$85` PDF watch), Woodhaven (`Fee Schedule` and `Home Resale Inspection Form`), and Westland (Chapter 46 Master Fee Schedule).
+- Monthly drift monitoring (`scripts/check_fee_drift.py` and `.github/workflows/monthly-fee-drift.yml`) tracks official URLs and fee PDFs against `data/municipal-snapshots.json`, prioritizing Southgate (`$200` initial / `$60` re-inspection), Woodhaven (`$200` initial / `$40` per inspector re-inspection & PDF forms), and Westland (Chapter 46 Master Fee Schedule). Note: Wyandotte and Northville Charter Township return `HTTP 403` to automated clients and are checked manually / via live search.
 
 ## 2. Metro Detroit Unsold Index (Rolling 6-Month Window)
 
