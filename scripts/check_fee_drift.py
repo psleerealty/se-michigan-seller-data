@@ -194,10 +194,11 @@ def main() -> None:
         f"- **Drift alerts detected:** {len(drift_items)}",
         f"- **Fetch errors:** {len(errors)}",
         "",
-        "## Priority Checks (Southgate, Woodhaven & Westland First)",
+        "## Priority Checks (Southgate, Woodhaven, Westland & Southfield First)",
         "- **Southgate:** Verify `$200` exterior inspection and `$60` re-inspection fee on `home_sales.php` and linked PDFs.",
         "- **Woodhaven:** Verify `$200` initial, `$40`/inspector re-inspection, furnace (>2 yrs) cert, and 60-day Buyer's Affidavit PDFs.",
         "- **Westland:** Verify `$250` Certificate of Approval and `$80` Approval Letter to Close (Ch. 46 Master Fee Schedule).",
+        "- **Southfield:** Monitor brand-new April 2026 Ordinance #1835 (`$190` POS inspection) and `point-of-sale-packet.pdf` for council amendments.",
         "",
     ]
 

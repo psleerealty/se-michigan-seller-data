@@ -1,12 +1,13 @@
 {
   "monitor": "se-michigan-municipal-fee-drift-targets",
-  "version": "2026.12.3",
-  "updated_date": "2026-12-28",
+  "version": "2027.01.1",
+  "updated_date": "2026-12-31",
   "attribution": "Compiled by Peter S. Lee, REALTOR® (MI License 6501416319) · askpeterlee.com",
   "priority_checks_first": [
     "City of Southgate: verify $200 exterior inspection and $60 re-inspection fee on home_sales.php and linked PDFs.",
     "City of Woodhaven: verify $200 initial, $40/inspector re-inspection, furnace (>2 yrs) cert, and 60-day Buyer's Affidavit PDFs.",
-    "City of Westland: verify $250 Certificate of Approval and $80 Approval Letter to Close against Ch. 46 Master Fee Schedule."
+    "City of Westland: verify $250 Certificate of Approval and $80 Approval Letter to Close against Ch. 46 Master Fee Schedule.",
+    "City of Southfield: monitor brand-new April 2026 Ordinance #1835 ($190 POS inspection) and point-of-sale-packet.pdf for council amendments/clarifications."
   ],
   "targets": [
     {
@@ -21,7 +22,7 @@
         "https://www.southgatemi.gov/departments/home_sales.php",
         "https://www.southgatemi.gov/departments/water/index.php"
       ],
-      "watch_notes": "Verified 2026-12-28: Exterior-only inspection is $200 with $60 per re-inspection (Home Sales Inspector 734-258-7783). Monthly monitor watches home_sales.php and linked PDFs for any fee schedule updates."
+      "watch_notes": "Verified 2026-12-28: Exterior-only inspection is $200 with $60 per re-inspection. Monthly monitor watches home_sales.php and linked PDFs for any fee schedule updates."
     },
     {
       "municipality": "City of Woodhaven",
@@ -35,7 +36,7 @@
         "https://www.woodhavenmi.org/departments/building_and_ordinance_enforcement/downloadable_forms.php",
         "https://www.woodhavenmi.org/departments/water_and_sewer/water_department.php"
       ],
-      "watch_notes": "Verified 2026-12-28: $200 initial + $40 per inspector for re-inspection; furnace heat-exchanger test/cert if >2 years old; buyer affidavit notarized or witnessed by Building Dept (60 days from closing, no move-in until pass)."
+      "watch_notes": "Verified 2026-12-28: $200 initial + $40 per inspector for re-inspection; furnace heat-exchanger test/cert if >2 years old; affidavit notarized or witnessed by Building Dept (60 days from closing, no move-in until pass). Monthly monitor watches Downloadable Forms PDFs."
     },
     {
       "municipality": "City of Westland",
@@ -51,6 +52,119 @@
         "https://www.cityofwestland.com/698/City-of-Westland-Planning-Fee-Schedule"
       ],
       "watch_notes": "FEE DRIFT VERIFIED 2026-12-27: Official Westland webpage and Chapter 46 Master Fee Schedule (Supp. 66, June 18, 2026) list Temporary Certificate of Approval / Approval Letter to Close at $80.00 (up from $40.00)."
+    },
+    {
+      "municipality": "City of Southfield",
+      "city_market": "Southfield",
+      "priority": "priority_4",
+      "pos_required": "Y",
+      "baseline_pos_fee_usd": "190",
+      "baseline_reinspection_fee": "0 for 1 seller follow-up inspection (included in $190: $40 app + $50 C of O + $100 inspection)",
+      "baseline_water_fee": "Not posted online (confirm when scheduling)",
+      "watch_urls": [
+        "https://www.cityofsouthfield.com/departments/building-department",
+        "https://www.cityofsouthfield.com/departments/public-works/water-sewer/water-billing",
+        "https://www.cityofsouthfield.com/sites/default/files/inline-files/point-of-sale-packet.pdf"
+      ],
+      "watch_notes": "DRIFT WATCH #4: Brand-new Ordinance #1835 approved April 2026 (Point of Sale Packet PDF at https://www.cityofsouthfield.com/sites/default/files/inline-files/point-of-sale-packet.pdf). Council reviewed wording clarifications in Oct-Nov 2026; watch monthly for amendments."
+    },
+    {
+      "municipality": "City of Allen Park",
+      "city_market": "Allen Park",
+      "priority": "standard",
+      "pos_required": "Y",
+      "baseline_pos_fee_usd": "175",
+      "baseline_reinspection_fee": "0 (1 final re-inspection included)",
+      "baseline_water_fee": "20 (added to final bill)",
+      "watch_urls": [
+        "https://cityofallenpark.org/departments/building_and_engineering/residential_sales_inspection.php",
+        "https://cityofallenpark.org/departments/department_of_public_service/how_to_faqs.php"
+      ],
+      "watch_notes": "Ordinance 04-2019, Ch. 10, Art. 10, Sec. 10-404."
+    },
+    {
+      "municipality": "Charter Township of Van Buren",
+      "city_market": "Belleville",
+      "priority": "standard",
+      "pos_required": "N",
+      "baseline_pos_fee_usd": "0",
+      "baseline_reinspection_fee": "N/A",
+      "baseline_water_fee": "Not posted online (confirm with Water & Sewer Dept)",
+      "watch_urls": [
+        "https://vbtmi.gov/how_do_i/schedule_an_inspection.php",
+        "https://vbtmi.gov/departments/water___sewer/index.php"
+      ],
+      "watch_notes": "Distinct from City of Belleville; confirms parcel jurisdiction on tax bill before assuming POS applies. Added in v2027.01.1 expansion."
+    },
+    {
+      "municipality": "City of Belleville",
+      "city_market": "Belleville",
+      "priority": "standard",
+      "pos_required": "Y",
+      "baseline_pos_fee_usd": "Verify current C of O fee with Building Clerk (734-697-9323 ext. 7015)",
+      "baseline_reinspection_fee": "Verify current re-inspection fee with Building Clerk (deducted from bond if Temporary C of O)",
+      "baseline_water_fee": "Not posted online (confirm when scheduling)",
+      "watch_urls": [
+        "https://bellevilleonthelake.com/departments/building-zoning/",
+        "https://bellevilleonthelake.com/departments/public-services/water/"
+      ],
+      "watch_notes": "Distinct from Van Buren Charter Township (many Belleville mailing addresses are in Van Buren Twp, which has no POS). Added in v2027.01.1 expansion."
+    },
+    {
+      "municipality": "City of Berkley",
+      "city_market": "Berkley",
+      "priority": "standard",
+      "pos_required": "N",
+      "baseline_pos_fee_usd": "0",
+      "baseline_reinspection_fee": "N/A",
+      "baseline_water_fee": "Not posted online (confirm with Public Works)",
+      "watch_urls": [
+        "https://www.berkleymi.gov/residents/pay-bill/pay-bill-water-bills",
+        "https://www.berkleymi.gov/public-works/final-water-bills"
+      ],
+      "watch_notes": "No published POS inspection for standard owner-occupied sales; rentals and vacant homes have separate rules. Added in v2027.01.1 expansion."
+    },
+    {
+      "municipality": "City of Birmingham",
+      "city_market": "Birmingham",
+      "priority": "standard",
+      "pos_required": "N",
+      "baseline_pos_fee_usd": "0",
+      "baseline_reinspection_fee": "N/A",
+      "baseline_water_fee": "0 with >=24 hr notice ($150 fee for same-day final billing)",
+      "watch_urls": [
+        "https://www.bhamgov.org/about_birmingham/city_departments/building_department/index.php",
+        "https://www.bhamgov.org/about_birmingham/city_departments/treasurer_s_office/water___sewer_billing.php"
+      ],
+      "watch_notes": "Notable $150 same-day final water billing rush fee if booked with less than 24 hours notice. Added in v2027.01.1 expansion."
+    },
+    {
+      "municipality": "Bloomfield Charter Township",
+      "city_market": "Bloomfield Hills",
+      "priority": "standard",
+      "pos_required": "N",
+      "baseline_pos_fee_usd": "0",
+      "baseline_reinspection_fee": "N/A",
+      "baseline_water_fee": "Not posted online (confirm with Water Dept)",
+      "watch_urls": [
+        "https://www.bloomfieldtwp.org/resources/forms/building-division/",
+        "https://www.bloomfieldtwp.org/publicworks/water-and-sewer/faqs/"
+      ],
+      "watch_notes": "Distinct from City of Bloomfield Hills; mailing addresses frequently say Bloomfield Hills even when parcel is in Bloomfield Township. Added in v2027.01.1 expansion."
+    },
+    {
+      "municipality": "City of Bloomfield Hills",
+      "city_market": "Bloomfield Hills",
+      "priority": "standard",
+      "pos_required": "N",
+      "baseline_pos_fee_usd": "0",
+      "baseline_reinspection_fee": "N/A",
+      "baseline_water_fee": "0 (Oakland County WRC balance status check; no final read)",
+      "watch_urls": [
+        "https://bloomfieldhills.gov/170/Code-Enforcement",
+        "https://www.oaklandcountymi.gov/government/water-resources-commissioner/drinking-water/community-info/bloomfield-hills"
+      ],
+      "watch_notes": "Distinct from Bloomfield Charter Township; City Hall 248-644-1520. Verify private well/septic vs. municipal water/sewer. Added in v2027.01.1 expansion."
     },
     {
       "municipality": "Charter Township of Brownstown",
@@ -81,18 +195,18 @@
       "watch_notes": "Rental properties separately require registration ($100) and biennial inspection ($200 + $40)."
     },
     {
-      "municipality": "City of Allen Park",
-      "city_market": "Allen Park",
+      "municipality": "City of Clawson",
+      "city_market": "Clawson",
       "priority": "standard",
-      "pos_required": "Y",
-      "baseline_pos_fee_usd": "175",
-      "baseline_reinspection_fee": "0 (1 final re-inspection included)",
-      "baseline_water_fee": "20 (added to final bill)",
+      "pos_required": "N",
+      "baseline_pos_fee_usd": "0",
+      "baseline_reinspection_fee": "N/A",
+      "baseline_water_fee": "Not posted online (confirm when scheduling)",
       "watch_urls": [
-        "https://cityofallenpark.org/departments/building_and_engineering/residential_sales_inspection.php",
-        "https://cityofallenpark.org/departments/department_of_public_service/how_to_faqs.php"
+        "https://cms3.revize.com/revize/clawsonnew/your_government/building_and_planning/docs/Clawson_Guide_to_Permits_06-07-2022.pdf",
+        "https://cms3.revize.com/revize/clawsonnew/communications/downloads/docs/Clawson-Resident-Guide-(08-2024-Revised).pdf"
       ],
-      "watch_notes": "Ordinance 04-2019, Ch. 10, Art. 10, Sec. 10-404."
+      "watch_notes": "City Hall operates Mon-Thu (closed Fridays); book final water read early. Added in v2027.01.1 expansion."
     },
     {
       "municipality": "City of Dearborn",
@@ -109,6 +223,21 @@
       "watch_notes": "Certificate of Occupancy is issued in the buyer's name; email buyer name to DbnSales@dearborn.gov once under contract."
     },
     {
+      "municipality": "City of Dearborn Heights",
+      "city_market": "Dearborn Heights",
+      "priority": "standard",
+      "pos_required": "Y",
+      "baseline_pos_fee_usd": "Verify current single-family/condo fee on Residential Certificate Inspection Application PDF",
+      "baseline_reinspection_fee": "Verify against Dearborn Heights Building and Zoning Permit Fees PDF",
+      "baseline_water_fee": "Not posted online (confirm when scheduling)",
+      "watch_urls": [
+        "https://www.dearbornheightsmi.gov/303/Building-Department",
+        "https://dearbornheightsmi.gov/416/Water-Billing",
+        "https://www.dearbornheightsmi.gov/DocumentCenter/View/2997/CERTIFICATE-INSPECTION-RESIDENTIAL-12-1-23-PDF"
+      ],
+      "watch_notes": "Application PDF at https://www.dearbornheightsmi.gov/DocumentCenter/View/2997/CERTIFICATE-INSPECTION-RESIDENTIAL-12-1-23-PDF. Added in v2027.01.1 expansion."
+    },
+    {
       "municipality": "City of Farmington Hills",
       "city_market": "Farmington Hills",
       "priority": "standard",
@@ -121,6 +250,93 @@
         "https://www.oaklandcountymi.gov/government/water-resources-commissioner/services/billing-services/billing-faqs"
       ],
       "watch_notes": "Rental properties require separate rental registration and exterior Certificate of Compliance."
+    },
+    {
+      "municipality": "City of Ferndale",
+      "city_market": "Ferndale",
+      "priority": "standard",
+      "pos_required": "N",
+      "baseline_pos_fee_usd": "0",
+      "baseline_reinspection_fee": "N/A",
+      "baseline_water_fee": "Not posted online (confirm when scheduling)",
+      "watch_urls": [
+        "https://www.ferndalemi.gov/government/finance",
+        "https://ferndalemi.gov/resources/water"
+      ],
+      "watch_notes": "No published POS inspection for standard owner-occupied sales; rentals require separate certification. Added in v2027.01.1 expansion."
+    },
+    {
+      "municipality": "City of Flat Rock",
+      "city_market": "Flat Rock",
+      "priority": "standard",
+      "pos_required": "Y",
+      "baseline_pos_fee_usd": "200",
+      "baseline_reinspection_fee": "0 for seller follow-up; 85 re-inspection + 25 bond processing if buyer Temporary C of O",
+      "baseline_water_fee": "Not posted online (confirm with DPS)",
+      "watch_urls": [
+        "https://www.flatrockmi.org/departments/building_and_safety/certificate_of_occupancy_for_resale.php",
+        "https://flatrockmi.org/departments/department_of_public_services/payment_options_water_rates__fee_schedule.php"
+      ],
+      "watch_notes": "Ordinance Ch. 18 Art. XII (Inspection Upon Transfer of Property). Added in v2027.01.1 expansion."
+    },
+    {
+      "municipality": "City of Garden City",
+      "city_market": "Garden City",
+      "priority": "standard",
+      "pos_required": "Y",
+      "baseline_pos_fee_usd": "200",
+      "baseline_reinspection_fee": "60 (verify against 2025-26 Comprehensive Fee Schedule PDF)",
+      "baseline_water_fee": "Not posted online (confirm with Water Billing)",
+      "watch_urls": [
+        "https://www.gardencitymi.org/154/Building",
+        "https://www.gardencitymi.org/faq.aspx",
+        "https://gardencitymi.org/DocumentCenter/View/6154/2025-26-Comprehensive-Fee-Schedule---last-amended-11-03-25"
+      ],
+      "watch_notes": "2025-26 Comprehensive Fee Schedule PDF at https://gardencitymi.org/DocumentCenter/View/6154/2025-26-Comprehensive-Fee-Schedule---last-amended-11-03-25. Added in v2027.01.1 expansion."
+    },
+    {
+      "municipality": "City of Gibraltar",
+      "city_market": "Gibraltar",
+      "priority": "standard",
+      "pos_required": "Y",
+      "baseline_pos_fee_usd": "225",
+      "baseline_reinspection_fee": "50 (per 2025 Adopted Building Fee Schedule; 1 final inspection included)",
+      "baseline_water_fee": "Not posted online (confirm with DPW)",
+      "watch_urls": [
+        "https://cityofgibraltarmi.gov/building-and-safety/",
+        "https://cityofgibraltarmi.gov/department-of-public-works/",
+        "https://cityofgibraltarmi.gov/wp-content/uploads/2025/04/ADOPTED-BLDG-FEE-SCHEDULE-2025.pdf"
+      ],
+      "watch_notes": "2025 Adopted Building Fee Schedule PDF at https://cityofgibraltarmi.gov/wp-content/uploads/2025/04/ADOPTED-BLDG-FEE-SCHEDULE-2025.pdf. Added in v2027.01.1 expansion."
+    },
+    {
+      "municipality": "Grosse Ile Township",
+      "city_market": "Grosse Ile",
+      "priority": "standard",
+      "pos_required": "N",
+      "baseline_pos_fee_usd": "0",
+      "baseline_reinspection_fee": "N/A",
+      "baseline_water_fee": "0",
+      "watch_urls": [
+        "https://www.grosseile.com/",
+        "https://cms4files1.revize.com/grosseilemi/How%20To%20Read%20Your%20Meter.pdf"
+      ],
+      "watch_notes": "Final water read steps are not published online; verified directly with Grosse Ile Township Utility Billing."
+    },
+    {
+      "municipality": "City of Lincoln Park",
+      "city_market": "Lincoln Park",
+      "priority": "standard",
+      "pos_required": "Y",
+      "baseline_pos_fee_usd": "150",
+      "baseline_reinspection_fee": "0 for follow-up inspection (included in $150); 50 if a 3rd inspection is needed",
+      "baseline_water_fee": "Not posted online (confirm when submitting form)",
+      "watch_urls": [
+        "https://www.citylp.com/206/Residential-Inspections-Prior-to-Sale",
+        "https://www.citylp.com/FormCenter/Water-Accounts-6/Final-Read-for-Water-Account-47",
+        "https://www.citylp.com/DocumentCenter/View/290/Resale-Application-PDF"
+      ],
+      "watch_notes": "Resale Application PDF at https://www.citylp.com/DocumentCenter/View/290/Resale-Application-PDF. Added in v2027.01.1 expansion."
     },
     {
       "municipality": "City of Livonia",
@@ -151,6 +367,20 @@
       "watch_notes": "Confirm City of Northville vs. Northville Township on tax bill; mailing address alone does not distinguish jurisdiction."
     },
     {
+      "municipality": "Northville Charter Township",
+      "city_market": "Northville",
+      "priority": "standard",
+      "pos_required": "N",
+      "baseline_pos_fee_usd": "0",
+      "baseline_reinspection_fee": "N/A",
+      "baseline_water_fee": "25",
+      "watch_urls": [
+        "https://www.twp.northville.mi.us/services/financial-services/water-and-sewer-financial-services/fees",
+        "https://www.twp.northville.mi.us/services/financial-services/water-and-sewer-financial-services/moving-request-a-final"
+      ],
+      "watch_notes": "Distinct from City of Northville; carries $25 final meter reading fee."
+    },
+    {
       "municipality": "City of Novi",
       "city_market": "Novi",
       "priority": "standard",
@@ -179,6 +409,34 @@
       "watch_notes": "City of Plymouth parcel IDs start with 49; distinct from Plymouth Charter Township."
     },
     {
+      "municipality": "Plymouth Charter Township",
+      "city_market": "Plymouth",
+      "priority": "standard",
+      "pos_required": "N",
+      "baseline_pos_fee_usd": "0",
+      "baseline_reinspection_fee": "N/A",
+      "baseline_water_fee": "See Township DPW Schedule of Fees",
+      "watch_urls": [
+        "https://www.plymouthtwp.org/government/departments/public_works/schedule_of_fees.php",
+        "https://www.plymouthtwp.org/government/departments/public_works/water_billing.php"
+      ],
+      "watch_notes": "Distinct from City of Plymouth; without a final bill at closing, unpaid balances stay with the property."
+    },
+    {
+      "municipality": "Charter Township of Redford",
+      "city_market": "Redford",
+      "priority": "standard",
+      "pos_required": "N",
+      "baseline_pos_fee_usd": "0",
+      "baseline_reinspection_fee": "N/A",
+      "baseline_water_fee": "Not posted online (confirm with Water Billing)",
+      "watch_urls": [
+        "https://www.redfordtwp.gov/252/Building-Safety",
+        "https://www.redfordtwp.gov/226/Water-Payments"
+      ],
+      "watch_notes": "No published POS inspection for standard owner-occupied sales; rentals and vacant buildings require separate registration/inspection (Building & Safety 313-387-2680). Added in v2027.01.1 expansion."
+    },
+    {
       "municipality": "City of Riverview",
       "city_market": "Riverview",
       "priority": "standard",
@@ -191,7 +449,78 @@
         "https://www.cityofriverview.com/departments/public_works/water_maintenance.php",
         "https://cityofriverview.com/Home%20Sale%20Checklist.pdf"
       ],
-      "watch_notes": "Verified 2026-12-28: $200 initial + $75 per re-inspection (+$50 utilities off, $50 cancel); licensed heating contractor furnace cert submitted to city; 6-month buyer affidavit + city-set escrow."
+      "watch_notes": "Home Sale Checklist PDF at https://cityofriverview.com/Home%20Sale%20Checklist.pdf."
+    },
+    {
+      "municipality": "City of Rochester",
+      "city_market": "Rochester",
+      "priority": "standard",
+      "pos_required": "N",
+      "baseline_pos_fee_usd": "0",
+      "baseline_reinspection_fee": "N/A",
+      "baseline_water_fee": "Not posted online (confirm with water clerk)",
+      "watch_urls": [
+        "https://www.rochestermi.org/141/Building-Department",
+        "https://rochestermi.org/160/Requested-Final-Bills"
+      ],
+      "watch_notes": "Distinct from City of Rochester Hills; confirm City of Rochester vs. Rochester Hills on tax bill. Added in v2027.01.1 expansion."
+    },
+    {
+      "municipality": "City of Rochester Hills",
+      "city_market": "Rochester Hills",
+      "priority": "standard",
+      "pos_required": "N",
+      "baseline_pos_fee_usd": "0",
+      "baseline_reinspection_fee": "N/A",
+      "baseline_water_fee": "Not posted online (confirm when scheduling)",
+      "watch_urls": [
+        "https://cms9files.revize.com/rochesterhillsmi/Building/ResidentialForms/NewHouse.pdf",
+        "https://cms9files.revize.com/rochesterhillsmi/Fiscal/Water_and_Sewer_Rates.pdf"
+      ],
+      "watch_notes": "Distinct from City of Rochester; no published POS inspection for standard owner-occupied sales. Added in v2027.01.1 expansion."
+    },
+    {
+      "municipality": "City of Rockwood",
+      "city_market": "Rockwood",
+      "priority": "standard",
+      "pos_required": "Y",
+      "baseline_pos_fee_usd": "Not posted online (confirm with Building Dept 734-379-9496)",
+      "baseline_reinspection_fee": "Not posted online (confirm with Building Dept 734-379-9496)",
+      "baseline_water_fee": "Not posted online (confirm when scheduling)",
+      "watch_urls": [
+        "https://www.rockwoodmi.org/building-and-safety",
+        "https://www.rockwoodmi.org/"
+      ],
+      "watch_notes": "Separately, Rockwood enacted a rental Certificate of Compliance ordinance on June 4, 2025. Added in v2027.01.1 expansion."
+    },
+    {
+      "municipality": "City of Romulus",
+      "city_market": "Romulus",
+      "priority": "standard",
+      "pos_required": "Y",
+      "baseline_pos_fee_usd": "Verify against 2025-2026 Building Dept Fee Schedule PDF (includes initial write-up and final inspection)",
+      "baseline_reinspection_fee": "Verify against 2025-2026 Building Dept Fee Schedule PDF",
+      "baseline_water_fee": "Not posted online (confirm when scheduling)",
+      "watch_urls": [
+        "https://www.romulusgov.com/197/Building-Safety",
+        "https://www.romulusgov.com/",
+        "https://www.romulusgov.com/DocumentCenter/View/661/Building-Dept-2025-to-2026-Fee-Schedule-PDF"
+      ],
+      "watch_notes": "2025-2026 Fee Schedule PDF at https://www.romulusgov.com/DocumentCenter/View/661/Building-Dept-2025-to-2026-Fee-Schedule-PDF. Added in v2027.01.1 expansion."
+    },
+    {
+      "municipality": "City of Royal Oak",
+      "city_market": "Royal Oak",
+      "priority": "standard",
+      "pos_required": "N",
+      "baseline_pos_fee_usd": "0",
+      "baseline_reinspection_fee": "N/A",
+      "baseline_water_fee": "0 ($50 missed appointment fee if city visit scheduled)",
+      "watch_urls": [
+        "https://www.romi.gov/176/Building-Inspection",
+        "https://romi.gov/311/Water-Billing"
+      ],
+      "watch_notes": "Final bill form PDF at https://www.romi.gov/DocumentCenter/View/26448/Request-for-Final-Water-Bill. Added in v2027.01.1 expansion."
     },
     {
       "municipality": "City of Taylor",
@@ -238,6 +567,35 @@
       "watch_notes": "Water & Sewer Division: 248-524-3370."
     },
     {
+      "municipality": "City of Wayne",
+      "city_market": "Wayne",
+      "priority": "standard",
+      "pos_required": "Y",
+      "baseline_pos_fee_usd": "Verify current fee on City Certification Guidelines PDF (Building Division 734-728-9100)",
+      "baseline_reinspection_fee": "0 for 1st re-inspection; 60 for additional re-inspections or no-shows",
+      "baseline_water_fee": "Not posted online (confirm when submitting form)",
+      "watch_urls": [
+        "https://www.cityofwayne.com/171/Building-Engineering",
+        "https://www.cityofwayne.com/214/Water-Billing",
+        "https://www.cityofwayne.com/DocumentCenter/View/1289/City-Certification-Guidelines"
+      ],
+      "watch_notes": "Guidelines PDF at https://www.cityofwayne.com/DocumentCenter/View/1289/City-Certification-Guidelines. Added in v2027.01.1 expansion."
+    },
+    {
+      "municipality": "Charter Township of West Bloomfield",
+      "city_market": "West Bloomfield",
+      "priority": "standard",
+      "pos_required": "N",
+      "baseline_pos_fee_usd": "0",
+      "baseline_reinspection_fee": "N/A",
+      "baseline_water_fee": "Not posted online (confirm with Water & Sewer Utilities)",
+      "watch_urls": [
+        "https://cms4files1.revize.com/westbloomfieldtwp/Sewer-Water%20Main%20Connection%20Application.pdf",
+        "https://cms4files1.revize.com/westbloomfieldtwp/Water%20and%20Sewer/2025-2026%20Customer%20Rates%20Water%20Sewer.pdf"
+      ],
+      "watch_notes": "Development Services 248-451-4818; no published POS inspection for standard owner-occupied sales. Added in v2027.01.1 expansion."
+    },
+    {
       "municipality": "City of Wyandotte",
       "city_market": "Wyandotte",
       "priority": "standard",
@@ -251,48 +609,6 @@
         "https://www.wyandottemi.gov/295/Forms"
       ],
       "watch_notes": "DETAIL DRIFT VERIFIED 2026-12-27: Official Wyandotte page specifies Mon-Thu 9am-2pm inspection hours and 5-year transferable residential Certificate of Approval (1 year for rentals); Code Sec. 171.004."
-    },
-    {
-      "municipality": "Grosse Ile Township",
-      "city_market": "Grosse Ile",
-      "priority": "standard",
-      "pos_required": "N",
-      "baseline_pos_fee_usd": "0",
-      "baseline_reinspection_fee": "N/A",
-      "baseline_water_fee": "0",
-      "watch_urls": [
-        "https://www.grosseile.com/",
-        "https://cms4files1.revize.com/grosseilemi/How%20To%20Read%20Your%20Meter.pdf"
-      ],
-      "watch_notes": "Final water read steps are not published online; verified directly with Grosse Ile Township Utility Billing."
-    },
-    {
-      "municipality": "Northville Charter Township",
-      "city_market": "Northville",
-      "priority": "standard",
-      "pos_required": "N",
-      "baseline_pos_fee_usd": "0",
-      "baseline_reinspection_fee": "N/A",
-      "baseline_water_fee": "25",
-      "watch_urls": [
-        "https://www.twp.northville.mi.us/services/financial-services/water-and-sewer-financial-services/fees",
-        "https://www.twp.northville.mi.us/services/financial-services/water-and-sewer-financial-services/moving-request-a-final"
-      ],
-      "watch_notes": "Distinct from City of Northville; carries $25 final meter reading fee."
-    },
-    {
-      "municipality": "Plymouth Charter Township",
-      "city_market": "Plymouth",
-      "priority": "standard",
-      "pos_required": "N",
-      "baseline_pos_fee_usd": "0",
-      "baseline_reinspection_fee": "N/A",
-      "baseline_water_fee": "See Township DPW Schedule of Fees",
-      "watch_urls": [
-        "https://www.plymouthtwp.org/government/departments/public_works/schedule_of_fees.php",
-        "https://www.plymouthtwp.org/government/departments/public_works/water_billing.php"
-      ],
-      "watch_notes": "Distinct from City of Plymouth; without a final bill at closing, unpaid balances stay with the property."
     }
   ]
 }

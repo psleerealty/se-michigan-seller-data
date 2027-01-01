@@ -101,9 +101,10 @@ def main() -> None:
     validate_pos_matrix()
     validate_unsold_index()
     validate_docs()
+    pos_count = len(read_csv(DATA_DIR / "municipal-pos-water-matrix.csv"))
     unsold = json.loads((DATA_DIR / "metro-detroit-unsold-index-6mo-rolling.json").read_text(encoding="utf-8"))
-    unsold_status = f"pending_broker_clearance (0 public rows)" if unsold.get("status") == "pending_broker_clearance" else f"{len(unsold['records'])} cities"
-    print(f"ALL VALIDATIONS PASSED (POS matrix: 20 jurisdictions, Unsold index: {unsold_status}, zero PII, attribution verified).")
+    unsold_status = "pending_broker_clearance (0 public rows)" if unsold.get("status") == "pending_broker_clearance" else f"{len(unsold['records'])} cities"
+    print(f"ALL VALIDATIONS PASSED (POS matrix: {pos_count} jurisdictions, Unsold index: {unsold_status}, zero PII, attribution verified).")
 
 
 if __name__ == "__main__":

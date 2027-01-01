@@ -2,6 +2,14 @@
 
 Compiled by Peter S. Lee, REALTOR® (MI License 6501416319) · askpeterlee.com
 
+## [2027.01.1] - 2026-12-31
+
+### Added — Expanded Southeast Michigan Municipal Coverage (20 → 42 Jurisdictions)
+- **Downriver (+5):** City of Flat Rock (`$200` resale C of O), City of Gibraltar (`$225` sale inspection + 5-yr furnace check), City of Lincoln Park (`$150` exterior-only inspection), City of Rockwood (residential resale inspection + Buyer's Affidavit), City of Romulus (C of O inspection).
+- **Woodward & Oakland (+11):** City of Berkley, City of Birmingham (`$150` same-day final water rush fee if `<24h` notice), City of Bloomfield Hills (Oakland WRC) & Bloomfield Charter Township (24h form), City of Clawson, City of Ferndale, City of Rochester, City of Rochester Hills, City of Royal Oak (self-read meter photo), **City of Southfield** (brand-new April 2026 **Ordinance #1835** `$190` residential Point-of-Sale inspection — added as Priority Watch #4), and Charter Township of West Bloomfield.
+- **Western Wayne (+6):** City of Belleville (C of O + registered HVAC cert + min `$500` temp bond) & Charter Township of Van Buren (non-POS), City of Dearborn Heights (POS), City of Garden City (`$200` C of O + HVAC cert + roof affidavit), Charter Township of Redford (non-POS), and City of Wayne (`For Sale Inspection` triggered on listing + HVAC/roof certs).
+- Updated `data/municipal-watch-targets.json` across all 42 jurisdictions.
+
 ## [2026.12.3] - 2026-12-28
 
 ### Verified Municipal Sync (`askpeterlee.com` Parity)
