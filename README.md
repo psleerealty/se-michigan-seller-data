@@ -94,7 +94,7 @@ See [`docs/methodology.md`](docs/methodology.md) and [`ATTRIBUTION.md`](ATTRIBUT
 - **License Scope:** The MIT License in [`LICENSE`](LICENSE) applies **solely to code, validation scripts, and GitHub Actions workflows** (`scripts/`, `.github/`). It does **not** grant commercial or redistribution rights over third-party market statistics, Realcomp II Ltd. data, or municipal government documents.
 - **Aggregation & Privacy:** All market schemas are strictly city-level aggregate totals. No property addresses, MLS listing numbers, parcel IDs, homeowner names, or agent names are included.
 - **Michigan Property Tax Proration:** Property tax proration in Michigan is **negotiable by contract** between buyer and seller (not a fixed statutory rule). Always review the purchase agreement and consult your title company or real estate attorney.
-- **Automated Municipal Drift Monitoring:** [`scripts/check_fee_drift.py`](scripts/check_fee_drift.py) and [`.github/workflows/monthly-fee-drift.yml`](.github/workflows/monthly-fee-drift.yml) monitor official URLs and fee PDFs across all 42 jurisdictions on the 1st of every month. Municipalities blocking automated HTTP clients (`HTTP 403`, such as Wyandotte and Northville Charter Township) are verified manually / via live search.
+- **Automated Municipal Drift Monitoring:** [`scripts/check_fee_drift.py`](scripts/check_fee_drift.py) and [`.github/workflows/monthly-fee-drift.yml`](.github/workflows/monthly-fee-drift.yml) monitor official URLs and fee PDFs across all 42 jurisdictions on the 1st of every month. Municipalities blocking automated HTTP clients (`HTTP 403`: Wyandotte, Northville Charter Township, and Romulus) are verified manually / via live search.
 
 ---
 
